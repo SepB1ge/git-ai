@@ -1,0 +1,24 @@
+tests/integration/bash_tool_conformance.rs
+  s_9749b33e27ba4e::t_fda43aadcc5d94 662-665,667-670
+  s_9749b33e27ba4e::t_3b5c3f48dfa87a 655-661,666,671-673
+  s_9749b33e27ba4e::t_3f72bdc2f3df3c 654
+src/commands/checkpoint_agent/bash_tool.rs
+  s_9749b33e27ba4e::t_590ab5158bcf56 369-373
+  s_9749b33e27ba4e::t_ddcb992dbcd222 410
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "83e0e6d881358a778cc1da6b0bdc3331da110fd9",
+  "prompts": {},
+  "sessions": {
+    "s_9749b33e27ba4e": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a40546119e68193f55e87a75dc256b0f32a787cba94ad15259fd60cfbc946525",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
