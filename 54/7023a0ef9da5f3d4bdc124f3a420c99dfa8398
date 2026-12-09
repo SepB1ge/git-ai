@@ -1,0 +1,23 @@
+tests/integration/repos/test_repo.rs
+  s_dc84d70bce09ab::t_1265dde50b7614 3778-3791
+  s_dc84d70bce09ab::t_5bc4a5eee46e2f 557-558
+  s_dc84d70bce09ab::t_2b8e6bfa32c4f7 3767-3770
+  s_dc84d70bce09ab::t_e146aa3beed25b 3771
+  s_dc84d70bce09ab::t_91edd532f984a0 4270-4313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "547023a0ef9da5f3d4bdc124f3a420c99dfa8398",
+  "prompts": {},
+  "sessions": {
+    "s_dc84d70bce09ab": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a8c4a8a9699dde464454da00bad8051859bb24dd46d65b2669305067689604a1",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
