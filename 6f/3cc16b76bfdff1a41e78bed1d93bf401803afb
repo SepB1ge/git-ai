@@ -1,0 +1,19 @@
+src/commands/checkpoint_agent/bash_tool.rs
+  s_1c6e808a54c945::t_2475dd4211e918 579
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6f3cc16b76bfdff1a41e78bed1d93bf401803afb",
+  "prompts": {},
+  "sessions": {
+    "s_1c6e808a54c945": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-7db68c945bbc107ddc6f54631913ac359e5a00033ff97cade08a9273e597dcb3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
