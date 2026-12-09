@@ -1,0 +1,19 @@
+README.md
+  s_94c64249c947a4::t_dbe3ef9fb10c5d 62,68,73-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "be898c839ca7a1836b46c1c10ad0ff79623faefd",
+  "prompts": {},
+  "sessions": {
+    "s_94c64249c947a4": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a3364c7dff2bee64e7e1e3bdc0ee3352086202f87f4c4b871f652afefba3cd46",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
