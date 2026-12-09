@@ -1,0 +1,22 @@
+tests/integration/hermes.rs
+  s_503ec6b59f7886::t_47393325bb8be6 436-439
+src/streams/agents/hermes.rs
+  s_503ec6b59f7886::t_a66a7a28297970 623-626
+  s_503ec6b59f7886::t_9aadaca6d31584 622
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a563217b0bfb3696ed4f6c806586e9734f7afdee",
+  "prompts": {},
+  "sessions": {
+    "s_503ec6b59f7886": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-0840997503ebdc109e8bf8974bd9a6361c1a3f48e067f35f920fa71e3a5a60ce",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
