@@ -1,0 +1,19 @@
+src/streams/agents/opencode.rs
+  s_503ec6b59f7886::t_b3ddecf59c207e 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e26684712ef4dc2c8853dda6f032143f2ada8389",
+  "prompts": {},
+  "sessions": {
+    "s_503ec6b59f7886": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-0840997503ebdc109e8bf8974bd9a6361c1a3f48e067f35f920fa71e3a5a60ce",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
