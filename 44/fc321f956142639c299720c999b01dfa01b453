@@ -1,0 +1,23 @@
+src/mdm/utils.rs
+  s_7bcd0c82476cd4::t_fad0d5525bc9b0 6
+  s_7bcd0c82476cd4::t_b2f6923356c3d2 518-538
+src/mdm/agents/cline.rs
+  s_7bcd0c82476cd4::t_defd1f9335f74d 3-6
+  s_7bcd0c82476cd4::t_ab2ae0adb6e00e 135,139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "44fc321f956142639c299720c999b01dfa01b453",
+  "prompts": {},
+  "sessions": {
+    "s_7bcd0c82476cd4": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a8161d76cbcf0ae8180e75c930913baae113abb42613c0d9b6b12c2111f68dac",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
