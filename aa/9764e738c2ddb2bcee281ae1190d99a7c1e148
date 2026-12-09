@@ -1,0 +1,31 @@
+tests/windows_install_script.rs
+  s_f4eae180a96ac7::t_5cd21a56be9f68 146
+src/commands/install_hooks.rs
+  s_f4eae180a96ac7::t_4efce4e9d322e1 1203
+  s_f4eae180a96ac7::t_8cf97b3d1e15de 1268
+  s_f4eae180a96ac7::t_a07877edf26450 1249
+tests/integration/repos/test_repo.rs
+  s_f4eae180a96ac7::t_3b0f359801499f 3683
+  s_f4eae180a96ac7::t_bb2f3bae0d6b96 4239-4249
+  s_f4eae180a96ac7::t_4426d33b0e1905 3723-3725
+tests/integration/install_hooks_comprehensive.rs
+  s_f4eae180a96ac7::t_3622ed6fbb0242 6-7,9-10,15-26
+  s_f4eae180a96ac7::t_471430521d8c8d 258
+  s_f4eae180a96ac7::t_0ce3db8d55488c 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aa9764e738c2ddb2bcee281ae1190d99a7c1e148",
+  "prompts": {},
+  "sessions": {
+    "s_f4eae180a96ac7": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-33bd0d936577730b9c230e1781a4aae323be8844baf7779431dc5896ceb08ae7",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
