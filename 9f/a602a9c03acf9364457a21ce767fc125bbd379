@@ -1,0 +1,27 @@
+src/commands/checkpoint_agent/presets/hermes.rs
+  s_9749b33e27ba4e::t_0c1ee9e3f0dcd2 1-6,8-11,15-118,120-198
+  s_9749b33e27ba4e::t_6c26a7ffce0afa 7,12-14,119,199-269,271-486,488-495,497-504,506-522
+  s_9749b33e27ba4e::t_c55f6f92919afd 270
+  s_9749b33e27ba4e::t_def15f51ea0945 487
+  s_9749b33e27ba4e::t_59582b39c2de55 496
+  s_9749b33e27ba4e::t_578b9165ced92c 505
+src/commands/checkpoint_agent/presets/mod.rs
+  s_9749b33e27ba4e::t_e3d2025c3c27eb 15
+  s_9749b33e27ba4e::t_4b62466bf702da 172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9fa602a9c03acf9364457a21ce767fc125bbd379",
+  "prompts": {},
+  "sessions": {
+    "s_9749b33e27ba4e": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a40546119e68193f55e87a75dc256b0f32a787cba94ad15259fd60cfbc946525",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
