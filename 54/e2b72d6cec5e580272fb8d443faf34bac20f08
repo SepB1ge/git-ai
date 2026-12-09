@@ -1,0 +1,24 @@
+tests/integration/bash_attribution.rs
+  s_1c6e808a54c945::t_125f64e006d2fc 525
+  s_1c6e808a54c945::t_b16402891266e4 558-563,569-574
+  s_1c6e808a54c945::t_901715086f5a9b 521-524,526-557,564-568,575-585
+  s_1c6e808a54c945::t_c21ca87c824e49 6-8
+  s_1c6e808a54c945::t_b3ff61d0801e0d 520
+  s_1c6e808a54c945::t_644f255d829737 586-587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "54e2b72d6cec5e580272fb8d443faf34bac20f08",
+  "prompts": {},
+  "sessions": {
+    "s_1c6e808a54c945": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-7db68c945bbc107ddc6f54631913ac359e5a00033ff97cade08a9273e597dcb3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
