@@ -1,0 +1,34 @@
+src/commands/checkpoint_agent/presets/mod.rs
+  s_1fe82520d7905f::t_c823fc7eb6d4ab 127,143-146
+src/streams/agents/hermes.rs
+  s_1fe82520d7905f::t_5992bca84efe12 1,7-8,12-14,16-18,28-46,126,166-183,187,218,221,248-251,253-255,258-290,296-379,383-522,528-540,547-593,604-628
+  s_1fe82520d7905f::t_730fb12a14c71c 523-527
+  s_1fe82520d7905f::t_ff76e1bca5a6a7 541-546
+  s_1fe82520d7905f::t_974e5422f5cf14 380-382
+  s_1fe82520d7905f::t_c823fc7eb6d4ab 2-6,9-11,15,19-27,47-125,127-165,184-186,188-217,219-220,222-247,252,256-257,291-295,594-603
+tests/fixtures/hermes-state/schema.sql
+  s_1fe82520d7905f::t_4c357d899c160a 8,10-14,84,117
+  s_1fe82520d7905f::t_6125caf9f4068a 1-7,9,15-83,85-116
+src/streams/sweep.rs
+  s_1fe82520d7905f::t_c823fc7eb6d4ab 43,62,81-84
+src/streams/agents/mod.rs
+  s_1fe82520d7905f::t_a9b73dbe3897ce 11,25
+src/streams/agents/opencode.rs
+  s_1fe82520d7905f::t_0dbf97305c56ff 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7acbbfd24f5d4a557f80c3d86d77610dfcea80c7",
+  "prompts": {},
+  "sessions": {
+    "s_1fe82520d7905f": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-b2ac1ebdb811c311550a5b4793476d9ab8b757a0c3a1494329b65bfabab7c83d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
