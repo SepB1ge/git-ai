@@ -1,0 +1,77 @@
+tests/integration/bash_tool_conformance.rs
+  s_9749b33e27ba4e::t_fda43aadcc5d94 662-665,667-670
+  s_9749b33e27ba4e::t_3b5c3f48dfa87a 655-661,666,671-673
+  s_9749b33e27ba4e::t_3f72bdc2f3df3c 654
+src/commands/checkpoint_agent/bash_tool.rs
+  s_9749b33e27ba4e::t_590ab5158bcf56 369-373
+  s_9749b33e27ba4e::t_ddcb992dbcd222 410
+src/commands/checkpoint_agent/presets/parse.rs
+  s_9749b33e27ba4e::t_7a4d88dfe9cc5b 150,362-383
+  s_9749b33e27ba4e::t_03b55d84ba7a6a 117-120,123,132-143,147-149
+  s_9749b33e27ba4e::t_cd9d2f7a724d94 144-146
+  s_9749b33e27ba4e::t_36b0095eb7072c 151-152,361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "143fd52c6ddf2c01f646bdf951534e167ccc348a",
+  "prompts": {},
+  "sessions": {
+    "s_1fe82520d7905f": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-b2ac1ebdb811c311550a5b4793476d9ab8b757a0c3a1494329b65bfabab7c83d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_7bcd0c82476cd4": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a8161d76cbcf0ae8180e75c930913baae113abb42613c0d9b6b12c2111f68dac",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_94c64249c947a4": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a3364c7dff2bee64e7e1e3bdc0ee3352086202f87f4c4b871f652afefba3cd46",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_9749b33e27ba4e": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a40546119e68193f55e87a75dc256b0f32a787cba94ad15259fd60cfbc946525",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_a1f3f959d1c9ff": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-d206b5ff7fd548b3826613de5c124c3f0c3a93ea3b7d6b32082633867d13fd67",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_dc84d70bce09ab": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-a8c4a8a9699dde464454da00bad8051859bb24dd46d65b2669305067689604a1",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_f4eae180a96ac7": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-33bd0d936577730b9c230e1781a4aae323be8844baf7779431dc5896ceb08ae7",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
