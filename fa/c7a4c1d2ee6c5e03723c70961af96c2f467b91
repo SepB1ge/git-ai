@@ -1,0 +1,23 @@
+tests/integration/hermes.rs
+  s_5a80760f417c97::t_e5c0de580a2309 768-818
+tests/fixtures/hermes-plugin-harness.py
+  s_5a80760f417c97::t_0aa0d3ea6e3c91 21-23,70-71,115-119
+agent-support/hermes/__init__.py
+  s_5a80760f417c97::t_9c9bacef3e0702 137-139,141-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fac7a4c1d2ee6c5e03723c70961af96c2f467b91",
+  "prompts": {},
+  "sessions": {
+    "s_5a80760f417c97": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-5abd4df085f2ff4d49dd3aaaaf86dc9fffc697d2d7f52c1c1a1fc86e304d26d3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
