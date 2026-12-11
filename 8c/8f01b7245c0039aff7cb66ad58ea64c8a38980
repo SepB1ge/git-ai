@@ -1,0 +1,28 @@
+src/mdm/agents/hermes.rs
+  s_4200d51085d19a::t_c1ec03fcee8295 259,262
+  s_4200d51085d19a::t_4497030f0937d5 6
+  s_4200d51085d19a::t_d22963374942ad 7
+src/mdm/utils.rs
+  s_4200d51085d19a::t_0e20a63c867d20 91-102,107
+  s_4200d51085d19a::t_3a842da53a482a 1652-1666
+  s_4200d51085d19a::t_385f08628ae9ed 127,133
+  s_4200d51085d19a::t_7ccf1c3bfdf202 5,1667-1669
+tests/integration/hermes.rs
+  s_4200d51085d19a::t_77ec60269f1e28 1895-1941
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8c8f01b7245c0039aff7cb66ad58ea64c8a38980",
+  "prompts": {},
+  "sessions": {
+    "s_4200d51085d19a": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-2175cd59158b453f417c6f2b3652cc483784af17619afb30e4a2683c3f3f76c3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
