@@ -1,0 +1,19 @@
+src/commands/checkpoint_agent/presets/hermes.rs
+  s_083a00ae48dc8e::t_e7fba27ba1e6d5 398
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d08b2a1ca37a5009e8357ec5feed801cda913be9",
+  "prompts": {},
+  "sessions": {
+    "s_083a00ae48dc8e": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-9df8b25c53729bada918a48b7a289b15fc325c9ab5b69e8fd26467b64d060dd6",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
