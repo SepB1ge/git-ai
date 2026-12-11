@@ -1,0 +1,32 @@
+tests/fixtures/hermes-plugin-harness.py
+  s_083a00ae48dc8e::t_7ff497df2002c3 15-20
+  s_083a00ae48dc8e::t_c1b2e209132921 47-49,62-79
+  s_083a00ae48dc8e::t_0d57bd5ba232e7 99-103,105-106
+  s_083a00ae48dc8e::t_848c7f9327ab28 138
+  s_083a00ae48dc8e::t_c6eb898e69d189 80-81
+tests/integration/hermes.rs
+  s_083a00ae48dc8e::t_7ad63b14141daf 695-703,710-712,719-720,722,725,727-730,736-741,743-748,750-754,756-757
+  s_083a00ae48dc8e::t_850cb30dabcf8d 709,713-718,721,723-724,726,731-735,742,749,755
+  s_083a00ae48dc8e::t_03cc4cc2bd8468 704-708
+agent-support/hermes/__init__.py
+  s_083a00ae48dc8e::t_5fe61a424a75aa 104-127,129-132,136-142
+  s_083a00ae48dc8e::t_d73486a1148c12 39-41
+agent-support/hermes/README.md
+  s_083a00ae48dc8e::t_65d45672eae8ac 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2ef3ac9df99a157534c20bb418887cf08f7fba34",
+  "prompts": {},
+  "sessions": {
+    "s_083a00ae48dc8e": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-9df8b25c53729bada918a48b7a289b15fc325c9ab5b69e8fd26467b64d060dd6",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
