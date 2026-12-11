@@ -1,0 +1,19 @@
+agent-support/hermes/__init__.py
+  s_1fe82520d7905f::t_e43b4f046e52ee 31-32,39-40,45-47,49,52-59,92-101,109,117-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ad1f3c539579d1814bf457e669a3a318516a64e6",
+  "prompts": {},
+  "sessions": {
+    "s_1fe82520d7905f": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-b2ac1ebdb811c311550a5b4793476d9ab8b757a0c3a1494329b65bfabab7c83d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
