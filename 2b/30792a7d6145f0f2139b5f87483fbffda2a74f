@@ -1,0 +1,19 @@
+agent-support/hermes/README.md
+  s_5a80760f417c97::t_49d454bf693e48 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2b30792a7d6145f0f2139b5f87483fbffda2a74f",
+  "prompts": {},
+  "sessions": {
+    "s_5a80760f417c97": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-5abd4df085f2ff4d49dd3aaaaf86dc9fffc697d2d7f52c1c1a1fc86e304d26d3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
