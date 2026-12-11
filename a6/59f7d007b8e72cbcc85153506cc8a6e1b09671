@@ -1,0 +1,41 @@
+agent-support/hermes/README.md
+  s_a32bd9c76e82f5::t_3940d0a762f589 11,13,20,37,59
+  s_9abdf022053c34::t_5d841b601b800f 22
+  s_9abdf022053c34::t_94cd9c12f1dfdb 15
+  s_a32bd9c76e82f5::t_e11aaeb9fa3ebf 86
+  s_9abdf022053c34::t_74302a111dafef 91
+  s_9abdf022053c34::t_eb7346e3564ff3 57
+  s_a10adf75414190::t_f0c36c665a59fd 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a659f7d007b8e72cbcc85153506cc8a6e1b09671",
+  "prompts": {},
+  "sessions": {
+    "s_9abdf022053c34": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-7a2ad2a1481df57cb9fd594e9366be2f6e471f36d208614644d8ac53f0491c8b",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_a10adf75414190": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-17f2ac6fec2621b8cae2c013423d433c247e2966b3fa0017cc0517b586c41922",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_a32bd9c76e82f5": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-8aee2e3aeab8384ebdd7ab486a19a2bb9f78c22b83a700e609438acb5fb97e5c",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
