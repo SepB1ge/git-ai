@@ -46,7 +46,7 @@ hermes -p <profile> plugins enable git-ai
 
 It sets `HERMES_HOME` to that home on each call, so an inherited `HERMES_HOME` cannot send the call to another home. It passes `-p default` for a home that is not a child of a folder named `profiles`, such as the usual default home and a custom `$HERMES_HOME`. It passes `-p <name>` for a live profile whose id `hermes -p` accepts, which excludes a reserved name such as `test`. For any other child of a `profiles` folder it passes no `-p`, and `HERMES_HOME` alone names the home: `profiles/default`, a name that is no profile id such as `profiles/Work`, a reserved name, a profile folder without an identity file, and a default home whose parent folder is named `profiles`. Restart the Hermes gateway and open sessions after the install to load the plugin.
 
-Where `hermes` is not on the `PATH`, or the call fails or runs longer than 30 seconds, `install-hooks` prints the command to run by hand:
+Where `hermes` is not on the `PATH`, or the call fails or runs longer than 120 seconds, `install-hooks` prints the command to run by hand:
 
 ```bash
 hermes -p <default|name> plugins enable git-ai    # run with HERMES_HOME unset

@@ -39,7 +39,10 @@ const DEFAULT_PROFILE: &str = "default";
 /// The names that `hermes -p` rejects. Hermes still lists a folder of such a
 /// name under `profiles/` as a profile.
 const RESERVED_PROFILE_NAMES: &[&str] = &["hermes", "test", "tmp", "root", "sudo"];
-const HERMES_COMMAND_TIMEOUT: Duration = Duration::from_secs(30);
+/// `hermes plugins enable` saves the entry, then asks the running gateway to
+/// reload its plugins. It waits up to 30 seconds for each of two gateways, so a
+/// shorter limit reports a failure for a plugin that is enabled.
+const HERMES_COMMAND_TIMEOUT: Duration = Duration::from_secs(120);
 const HERMES_COMMAND_POLL: Duration = Duration::from_millis(50);
 
 #[derive(Default)]
