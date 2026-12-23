@@ -4,8 +4,9 @@ usage: hermes-plugin-harness.py <plugin __init__.py> <json spec>
 
 The spec holds:
   ctx_cwd  what `ctx.session_cwd()` returns, the session's launch directory
-  helper   how the stub of `tools.file_tools_paths` behaves:
-           "present" returns the directory recorded for the task id,
+  helper   how the stub of `_authoritative_workspace_root` behaves:
+           "present" returns the directory recorded for the task id, or
+           under the "tool_session_cwd" rule the one that `terminal` recorded,
            "raises" raises, "missing" is not importable
   session_key  optional: the value of the session key context variable, as a
            gateway session sets it. Without it the variable is empty, as in
@@ -15,7 +16,8 @@ The spec holds:
   terminal_rule  optional: the key rule of the stubbed `terminal` tool.
            "per_child" (default) is `terminal_tool_of_v0_23`, "session_key"
            is `terminal_tool_of_v0_22`, "tool_session_cwd" is
-           `terminal_tool_of_v1_0` with the `tool_session_cwd` lookup
+           `terminal_tool_of_v1_0` with the `tool_session_cwd` lookup,
+           which the file tools use too
   delegated_child  optional: true marks the calls as those of a delegated
            child, which inherits the session key of its parent
   delegation_helper  optional: how `agent.delegation_context` behaves.
@@ -113,6 +115,9 @@ def authoritative_workspace_root(task_id="default"):
     if spec["helper"] == "raises":
         raise RuntimeError("helper failed")
     try:
+        # From v1.0 the file tools read the record of the `terminal` tool.
+        if terminal_rule == "tool_session_cwd":
+            return tool_session_cwd(task_id)
         return get_session_cwd(task_id)
     except Exception:
         return None
@@ -143,13 +148,16 @@ if spec.get("delegation_helper") == "missing":
     sys.modules["agent.delegation_context"] = None
 else:
     stub_module("agent.delegation_context", is_delegated_child_context=is_delegated_child_context)
+# From v0.23.6 the helper lives in `terminal_backends`, and the old module name
+# is a compatibility alias. The stub of v1.0 leaves the alias out.
+paths_module = "tools.file_tools_paths"
+if terminal_rule == "tool_session_cwd":
+    stub_module("terminal_backends", __path__=[])
+    paths_module = "terminal_backends.workspace_paths"
 if spec["helper"] == "missing":
-    sys.modules["tools.file_tools_paths"] = None
+    sys.modules[paths_module] = None
 else:
-    stub_module(
-        "tools.file_tools_paths",
-        _authoritative_workspace_root=authoritative_workspace_root,
-    )
+    stub_module(paths_module, _authoritative_workspace_root=authoritative_workspace_root)
 
 
 class Ctx:

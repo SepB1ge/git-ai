@@ -156,9 +156,13 @@ def _terminal_record(task_id):
 
 
 def _task_root(task_id):
-    """What the file tools and `execute_code` resolve against: the record of
-    the task id, else a registered or configured cwd."""
-    from tools.file_tools_paths import _authoritative_workspace_root
+    """What the file tools and `execute_code` resolve against: the cwd record of
+    the call (before Hermes v1.0, of the task id), else a registered or
+    configured cwd."""
+    try:
+        from terminal_backends.workspace_paths import _authoritative_workspace_root
+    except ImportError:
+        from tools.file_tools_paths import _authoritative_workspace_root
 
     return _authoritative_workspace_root(task_id or "default")
 

@@ -834,8 +834,9 @@ mod plugin_cwd {
                 "helper": "present",
                 "session_key": SESSION_KEY,
                 "steps": [
-                    // The file tools read the task id record, never the one
-                    // of the session key, which only `terminal` writes.
+                    // Before Hermes v1.0 the file tools read the task id record,
+                    // never the one of the session key, which only `terminal`
+                    // writes.
                     set_base_under(SESSION_KEY, elsewhere.path()),
                     set_base(&repo.canonical_path()),
                     hook("pre_tool_call", "write_file", &args),
@@ -849,6 +850,43 @@ mod plugin_cwd {
         );
 
         repo.stage_all_and_commit("Hermes gateway edit").unwrap();
+        repo.filename("notes.txt").assert_committed_lines(lines![
+            "head".unattributed_human(),
+            "ai line".ai(),
+            "tail".unattributed_human(),
+        ]);
+    }
+
+    /// From Hermes v1.0 the file tools read the record of the `terminal` tool,
+    /// which a gateway session keeps under its session key.
+    #[test]
+    fn test_hermes_plugin_sends_the_session_key_directory_of_a_file_tool_from_hermes_v1_0() {
+        let launch_dir = TestRepo::new();
+        let repo = repo_with_notes();
+        let elsewhere = tempfile::tempdir().unwrap();
+        let args = json!({ "path": "notes.txt" });
+        run_spec(
+            &repo,
+            json!({
+                "ctx_cwd": launch_dir.canonical_path(),
+                "helper": "present",
+                "session_key": SESSION_KEY,
+                "terminal_rule": "tool_session_cwd",
+                "steps": [
+                    set_base(elsewhere.path()),
+                    set_base_under(SESSION_KEY, &repo.canonical_path()),
+                    hook("pre_tool_call", "write_file", &args),
+                    write(
+                        &repo.canonical_path().join("notes.txt"),
+                        "head\nai line\ntail\n",
+                    ),
+                    hook("post_tool_call", "write_file", &args),
+                ],
+            }),
+        );
+
+        repo.stage_all_and_commit("Hermes v1.0 gateway edit")
+            .unwrap();
         repo.filename("notes.txt").assert_committed_lines(lines![
             "head".unattributed_human(),
             "ai line".ai(),
