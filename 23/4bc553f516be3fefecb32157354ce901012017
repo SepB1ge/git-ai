@@ -1,0 +1,18 @@
+agent-support/hermes/__init__.py
+  h_bc994ffe6bcda4 159-165
+tests/fixtures/hermes-plugin-harness.py
+  h_bc994ffe6bcda4 116-118,149-154,156,158
+tests/integration/hermes.rs
+  h_bc994ffe6bcda4 837-839,860-896
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "234bc553f516be3fefecb32157354ce901012017",
+  "prompts": {},
+  "humans": {
+    "h_bc994ffe6bcda4": {
+      "author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
